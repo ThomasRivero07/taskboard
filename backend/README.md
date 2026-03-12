@@ -1,7 +1,7 @@
  # TaskBoard
 
 ## Demo en vivo
-👉 [Ver app online](https://taskboard-frontend.onrender.com)
+ [Ver app online](https://taskboard-frontend-0k2b.onrender.com)
 
 ## Descripción
 Aplicación web full stack de gestión de tareas estilo Trello. Los usuarios pueden registrarse, crear tareas y organizarlas en columnas con drag & drop en tiempo real.
@@ -19,7 +19,7 @@ Aplicación web full stack de gestión de tareas estilo Trello. Los usuarios pue
 - **Auth:** JWT + bcrypt
 - **Deploy:** Render
 
-## 🚀 Cómo ejecutarla localmente
+## Cómo ejecutarla localmente
 ```bash
 # Backend
 cd backend
